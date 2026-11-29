@@ -283,8 +283,6 @@ cd ESP32-BLE-airmouse
 | Châu Nhật Nguyên | SE203853 | |
 | Hoàng Minh Nhật | SE204723 | |
 
-*(Add remaining CDP301 group members here if applicable)*
-
 **Course:** Circuit Design Project (`CDP301`) — FPT University, Ho Chi Minh City.
 
 **References** (course guidelines are in `FinalProject-CDP301-Description/`)
