@@ -280,6 +280,8 @@ cd ESP32-BLE-airmouse
 | :--- | :--- | :--- |
 | Nguyễn Đăng Khoa | SE204014 | [@proGion](https://github.com/proGion) |
 | Hoàng Kiến Quốc | SE203373 | [@hoangkienquoc0311-rgb](https://github.com/hoangkienquoc0311-rgb) |
+| Châu Nhật Nguyên | SE203853 | |
+| Hoàng Minh Nhật | SE204723 | |
 
 *(Add remaining CDP301 group members here if applicable)*
 
